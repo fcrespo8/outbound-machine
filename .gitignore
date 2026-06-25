@@ -1,0 +1,15 @@
+# Credenciales — NUNCA subir a GitHub
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# CSVs locales de prueba
+*.csv
+
+# Sistema
+.DS_Store
